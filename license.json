@@ -1,6 +1,6 @@
 {
   "license": "valid",
-  "expire": "2026-12-31",
+  "expire": "2026-01-31",
   "machine_id": "ABC123",
   "features": ["fee_totfa", "report_export"]
 }
